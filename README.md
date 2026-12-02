@@ -25,11 +25,3 @@ Los datos se quedan en IndexedDB de este navegador. No hay cuenta de Raw Proyect
 2. En **Importar**, conecta Steam, Epic Games o GOG. Cada botón abre la biblioteca o la descarga de datos de esa tienda.
 3. Suelta el JSON o CSV en el importador, o registra un juego a mano.
 4. Revisa horas, logros y la tarjeta PNG.
-
-## Publicar cambios en GitHub
-
-En este equipo, `Subir-GitHub.bat` (no se sube al repositorio) envía la carpeta a [github.com/Alpargato/gamevault](https://github.com/Alpargato/gamevault).
-
-Edita `index.html`. El archivo `gamevault_tracker_multiplataforma-v2.html` es una copia local y no entra en el repositorio.
-
-Hace falta Git, y GitHub CLI (`gh`) con sesión iniciada si el repositorio todavía no existe.
